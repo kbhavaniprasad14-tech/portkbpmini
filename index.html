@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/eee3de9cd3.js" crossorigin="anonymous"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="./home.css">
+
+</head>
+
+<body>
+
+
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <h2>Portfolio</h2>
+        </div>
+
+        <div class="d-flex flex-row justify-content-center">
+            <li>
+                <a href="#home" class="home" onclick="display('sectionhome')"><i class="fa-solid fa-house" style="color: rgb(23, 53, 68);"></i></a>
+                <a href="#skills" class="home">Skills</a>
+                <a href="#projects">Projects</a>
+                <button class="cv" onclick="display('sectionresumecv')">My CV</button>
+            </li>
+        </div>
+    </nav>
+
+    <div class="container-fluid all">
+
+
+
+        <div class="main_container" id="sectionhome">
+
+            <div class="container profile ">
+                <div id="home">
+
+                </div>
+                <div class="row d-flex flex-row justify-content-center">
+
+                    <div class="col-sm-8 col-7 col-md-8 col-lg-8 col-xl-8">
+                        <div class="profile_card_side_1  d-flex flex-column justify-content-center">
+                            <h1>Hi,I'm Bhavaniprasad</h1>
+                            <h2>Web Developer, <span class="Freelancer_highlight">Freelancer</span> & Full Stack Developer</h2>
+                            <p>I build accessible, fast, and user-friendly web experiences.</p>
+                            <button class="btn_view_work btn-primary"><a href="https://projectlaborg.ccbp.tech/#">View My Work</a></button>
+                        </div>
+                    </div>
+
+                    <div class="dp_profile_card_side_2 text-center d-flex flex-column justify-content-center">
+                        <div class="dp_image">
+                            <img src="https://media.licdn.com/dms/image/v2/D5603AQEVVe7AoKZ5uQ/profile-displayphoto-scale_400_400/B56ZtQQdwfJoAk-/0/1766578053605?e=1781740800&v=beta&t=HWDhMR0qRzYuq_Gpz2dWAsUD_UJbHFKjzlQb9A7yOPE" class="dp" />
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="row">
+                    <div class="col-sm-12 col-12 col-md-12 col-lg-12 col-xl-12">
+                        <div class="about_desc">
+                            <div class="d-flex flex-row">
+                                <i class="fa-solid fa-user" style="color: rgb(13, 160, 12);"></i>
+                                <h4>About me</h4>
+                            </div>
+                            <p>Passionate to Build my own websites, and integrate new Technologies that I frequently learn. "Learning & Implementation is my way of Upskilling.</p>
+                            <a href="https://www.linkedin.com/in/k-bhavani-prasad/">Linked </a><i class="fa-brands fa-linkedin" style="color: rgb(13, 160, 12);"></i><i class="fa-solid fa-right-to-bracket fa-flip" style="color: rgb(13, 160, 12);"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+            <div class="container" id="skills">
+                <div class="row">
+                    <div class="skills_box_head d-flex flex-row col-sm-12 col-12 col-md-12 col-lg-12 col-xl-12">
+                        <i class="fa-solid fa-code" style="color: rgb(177, 151, 252);"></i>
+                        <h1 class="skills_heading">My Skills</h1>
+                    </div>
+                </div>
+
+
+                <div class="row d-flex flex-row justify-content-center">
+
+
+                    <div class="d-flex flex-row justify-content-center text-center">
+
+                        <div class="cardz text-center">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/portfolio-skills-html-img.png" class="img_html" />
+                            <button class="btn_certificate btn-success" onclick="display('sectionhtmlcertificate')">HTML<br>Certificate</button>
+                        </div>
+
+                        <div class="cardz text-center">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/portfolio-skills-css-img.png" class="img_html" />
+                            <button class="btn_certificate btn-success" onclick="display('sectioncsscertificate')">CSS<br>Certificate</button>
+                        </div>
+
+                    </div>
+
+                    <div class="d-flex flex-row justify-content-center">
+
+                        <div class="cardz text-center">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/portfolio-skills-bootstrap-img.png" class="img_html" />
+                            <button class="btn_certificate btn-success">Bootstrap<br>Certificate</button>
+                        </div>
+
+                        <div class="cardz text-center">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFCHi18uXFtRb1_q7pQIVxYlwqvhVzCzZ4PQ&s" class="img_python" />
+                            <button class="btn_certificate btn-success">Python<br>Certificate</button>
+                        </div>
+
+                    </div>
+
+                    <div class="d-flex flex-row justify-content-center">
+
+                        <div class="cardz text-center">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKAjLuvALn5Er5PipKjflqWcG94316eTDQwg&s" class="img_html" />
+                            <button class="btn_certificate btn-success">MySQL<br>Certificate</button>
+                        </div>
+
+
+
+                    </div>
+
+
+                </div>
+
+                <div class="">
+                    <p class="note"><span class="note_highlight">NOTE:</span>Learning more Skills & languages, they will be updated here after my course completion..</p>
+                </div>
+
+            </div>
+
+
+
+            <script type="text/javascript" src="https://new-assets.ccbp.in/frontend/content/static-ccbp-ui-kit/static-ccbp-ui-kit.js"></script>
+            <script src="https://kit.fontawesome.com/eee3de9cd3.js" crossorigin="anonymous"></script>
+            <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,655 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.all {
+
+    transform: translateY(100px);
+    opacity: 0;
+    animation: intro 1s ease forwards;
+}
+
+@keyframes intro {
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    scroll-behavior: smooth;
+}
+
+.profile_card_side_1 a {
+    color: white;
+    font-family: "Roboto";
+    font-weight: 400;
+}
+
+.navbar {
+    height: 65px;
+    width: 100%;
+    position: fixed;
+    background-color: lightgray;
+    list-style: none;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+
+    /* Glass Effect */
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+
+    z-index: 1000;
+    border-width: 1px;
+    border-color: #b7bdb9;
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar a {
+    margin-left: 10px;
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+    font-family: "Roboto";
+    font-size: 14px;
+
+}
+
+.fa-house {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.logo h2 {
+    font-weight: 700;
+    font-size: 25px;
+    font-family: "Roboto";
+    padding-top: 10px;
+}
+
+.Freelancer_highlight {
+    color: #3f2c96;
+}
+
+.btn_view_work {
+    width: 150px;
+    height: 40px;
+    border-radius: 8px;
+}
+
+.main_container {
+    margin-top: 80px;
+    background-color: white;
+}
+
+.profile {
+    width: 100%;
+}
+
+.profile_card_side_1 {
+    height: 100%;
+    background-color: white;
+    padding: 10px;
+}
+
+.profile_card_side_1 h1 {
+    font-weight: bold;
+    font-family: "Roboto";
+    font-size: 30px;
+}
+
+.profile_card_side_1 h2 {
+    font-weight: 600;
+    font-family: "Roboto";
+    font-size: 20px;
+    color: #3089f0;
+}
+
+.profile_card_side_1 p {
+    font-weight: normal;
+    font-family: "Roboto";
+    font-size: 12px;
+    color: #b7bdb9;
+}
+
+.dp_image {
+    height: 150px;
+    width: 150px;
+    padding: 10px;
+}
+
+.dp {
+    height: 100%;
+    width: 100%;
+    border-radius: 1000px;
+
+}
+
+.about_desc {
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 5px;
+    border-width: 1px;
+    border-style: solid;
+    padding: 10px;
+    border-color: #b7bdb9;
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+
+}
+
+.about_desc h4 {
+    font-family: "Roboto";
+    font-weight: bold;
+    font-size: 18px;
+    color: black;
+    text-decoration: underline;
+    padding-top: 18px;
+    padding-left: 6px;
+}
+
+.about_desc p {
+    color: #828282;
+    font-size: 12px;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-weight: 400;
+}
+
+.about_desc a {
+    font-weight: 400;
+    font-family: "Roboto";
+    font-size: 13px;
+    padding-left: 10px;
+    color: #1bb547;
+}
+
+.fa-user {
+    padding-bottom: 10px;
+    padding-left: 12px;
+    padding-top: 10px;
+    padding-right: 10px;
+    background-color: #c6f7bc;
+    height: 42px;
+    width: 42px;
+    font-size: 22px;
+    border-radius: 8px;
+}
+
+.fa-right-to-bracket {
+    margin-left: 10px;
+    font-size: 13px;
+}
+
+.fa-code {
+    padding-top: 26px;
+    height: 42px;
+    width: 42px;
+    background-color: #e6dfed;
+    border-radius: 8px;
+    padding-bottom: 10px;
+    padding-left: 12px;
+    padding-top: 12px;
+    padding-right: 10px;
+    margin-top: 17px;
+    margin-left: 20px;
+}
+
+.cardz {
+    height: 160px;
+    width: 150px;
+    margin: 10px;
+    border-width: 1px;
+    border-style: solid;
+    padding: 10px;
+    border-color: #b7bdb9;
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.img_html {
+    height: 70%;
+    text-align: center;
+}
+
+.cardz p {
+    font-family: "Roboto";
+    font-size: 12px;
+    color: #828282;
+    font-weight: 400;
+    background-color: #deded9;
+    margin: 4px;
+    padding-top: 4px;
+    padding: 3px;
+    border-radius: 8px;
+    background-size: cover;
+    background: rgba(61, 61, 60, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+}
+
+.note_highlight {
+    color: #315e1d;
+    font-weight: bold;
+    font-family: "Roboto";
+    font-size: 10px;
+}
+
+.note {
+    font-family: "Roboto";
+    font-size: 10px;
+    text-align: center;
+    color: #2c6b0f;
+    font-weight: 300;
+    background-color: #c5e0b8;
+    margin: 4px;
+    padding-top: 4px;
+    padding: 3px;
+    border-radius: 8px;
+    background-size: cover;
+    background: rgba(223, 252, 210, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-width: 1px;
+    border-style: dashed;
+    border-color: #b5d4a7;
+
+}
+
+.css_box {
+    font-family: "Roboto";
+    font-size: 12px;
+    color: #828282;
+    font-weight: 400;
+    background-color: #dce8f5;
+    margin: 4px;
+    padding-top: 4px;
+    padding: 3px;
+    border-radius: 8px;
+    background-size: cover;
+
+}
+
+.img_python {
+    height: 96px;
+}
+
+.skills_box_head {
+    margin-left: 15px;
+}
+
+.skills_heading {
+    padding-top: 20px;
+    padding-left: 6px;
+    font-family: "Roboto";
+    font-weight: 600;
+    font-size: 18px;
+    padding-top: 25px;
+}
+
+.cv {
+    height: 35px;
+    width: 70px;
+    text-align: center;
+    padding-right: 6px;
+    padding-left: 3px;
+    border-radius: 5px;
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.5);
+    margin-left: 6px;
+    font-weight: 500;
+    border-color: gold;
+    color: #2b1a00;
+    background:
+        linear-gradient(145deg,
+            #fff6c7 0%,
+            #ffd95a 20%,
+            #ffbf00 40%,
+            #ffea8a 55%,
+            #c28b00 75%,
+            #fff4b0 100%);
+}
+
+.btn_certificate {
+
+    width: 100px;
+
+    font-family: "Roboto";
+    font-size: 12px;
+    text-align: center;
+    color: #2c6b0f;
+    font-weight: 600;
+    background-color: #c5e0b8;
+    margin: 4px;
+    padding-top: 4px;
+    padding: 3px;
+    border-radius: 8px;
+    background-size: cover;
+    background: rgba(223, 252, 210, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-width: 1px;
+    border-style: solid;
+    border-color: #b5d4a7;
+}
+
+.certificate_image {
+    margin-top: 20%;
+
+    width: 100%;
+}
+
+.context_in_certificate {
+    font-family: "Roboto";
+    font-size: 10px;
+    text-align: center;
+    color: #2c6b0f;
+    font-weight: 300;
+    background-color: #c5e0b8;
+    margin: 4px;
+    padding-top: 4px;
+    padding: 3px;
+    border-radius: 8px;
+    background-size: cover;
+    background: rgba(223, 252, 210, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-width: 1px;
+    border-style: dashed;
+    border-color: #b5d4a7;
+
+}
+
+.fa-backward {
+    margin-top: 80px;
+    height: 42px;
+    width: 42px;
+    background-color: #e6dfed;
+    border-radius: 8px;
+    padding-bottom: 10px;
+    padding-left: 12px;
+    padding-top: 12px;
+    padding-right: 10px;
+    margin-left: 20px;
+}
+
+.fa-layer-group {
+    padding-top: 26px;
+    height: 42px;
+    width: 42px;
+    background-color: #e6dfed;
+    border-radius: 8px;
+    padding-bottom: 10px;
+    padding-left: 12px;
+    padding-top: 12px;
+    padding-right: 10px;
+    margin-top: 17px;
+    margin-left: 20px;
+}
+
+.fa-android {
+    padding-bottom: 10px;
+    padding-left: 8px;
+    padding-top: 10px;
+    padding-right: 10px;
+    background-color: #f5f08e;
+    height: 42px;
+    width: 42px;
+    font-size: 22px;
+    border-radius: 8px;
+}
+
+.project_pic {
+    width: 100%;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.proj_card {
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 5px;
+    border-width: 1px;
+    border-style: solid;
+    padding: 10px;
+    border-color: #b7bdb9;
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    margin-bottom: 10px;
+
+}
+
+.proj_card h4 {
+    font-family: "Roboto";
+    font-weight: bold;
+    font-size: 18px;
+    color: black;
+    text-decoration: underline;
+    padding-top: 8px;
+    padding-left: 6px;
+}
+
+.proj_card p {
+    color: #828282;
+    font-size: 12px;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-weight: 400;
+}
+
+.proj_card a {
+    font-weight: 400;
+    font-family: "Roboto";
+    font-size: 13px;
+    padding-left: 10px;
+    color: #1bb547;
+}
+
+.proj_languages_html {
+
+    font-family: "Roboto";
+    font-size: 10px;
+    text-align: center;
+    color: #2c6b0f;
+    font-weight: 300;
+    background-color: #c5e0b8;
+    margin: 4px;
+    padding-top: 0px;
+    padding: 3px;
+    border-radius: 8px;
+    background-size: cover;
+    background: rgba(223, 252, 210, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-width: 1px;
+    border-style: dashed;
+    border-color: #b5d4a7;
+    height: 35px;
+    width: 60px;
+}
+
+.proj_languages_css {
+
+    font-family: "Roboto";
+    font-size: 10px;
+    text-align: center;
+    color: #2c6b0f;
+    font-weight: 300;
+    background-color: #c5e0b8;
+    margin: 4px;
+    padding-top: 0px;
+    padding: 3px;
+    border-radius: 8px;
+    background-size: cover;
+    background: rgba(223, 252, 210, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-width: 1px;
+    border-style: dashed;
+    border-color: #b5d4a7;
+    height: 35px;
+    width: 60px;
+}
+
+.proj_languages_js {
+
+    font-family: "Roboto";
+    font-size: 10px;
+    text-align: center;
+    color: #2c6b0f;
+    font-weight: 300;
+    background-color: #c5e0b8;
+    margin: 4px;
+    padding-top: 0px;
+    padding: 3px;
+    border-radius: 8px;
+    background-size: cover;
+    background: rgba(223, 252, 210, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-width: 1px;
+    border-style: dashed;
+    border-color: #b5d4a7;
+    height: 35px;
+    width: 60px;
+}
+
+.proj_languages_boot {
+
+    font-family: "Roboto";
+    font-size: 10px;
+    text-align: center;
+    color: #2c6b0f;
+    font-weight: 300;
+    background-color: #c5e0b8;
+    margin: 4px;
+    padding-top: 0px;
+    padding: 3px;
+    border-radius: 8px;
+    background-size: cover;
+    background: rgba(223, 252, 210, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-width: 1px;
+    border-style: dashed;
+    border-color: #b5d4a7;
+    height: 35px;
+    width: 80px;
+}
+
+.btn_resume {
+    height: 35px;
+    width: 120px;
+    border-radius: 7px;
+}
+
+
+
+
+.bg-container_foot {
+    background-color: white;
+    background-size: cover;
+    width: 100%;
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+
+
+
+    margin-top: 5px;
+    border-width: 1px;
+    border-style: solid;
+    padding: 10px;
+    border-color: #b7bdb9;
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.1);
+
+
+
+}
+
+
+
+.fa-brands {
+    color: Black;
+}
+
+.backoficons {
+
+    height: 50px;
+    width: 50px;
+    text-align: center;
+    border-radius: 40px;
+    padding-top: 12px;
+    margin: 10px;
+
+    color: #9e1033;
+    background-color: #c5e0b8;
+    background: rgba(223, 252, 210, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-width: 1px;
+    border-style: dashed;
+    border-color: #b5d4a7;
+
+}
+
+.para {
+    color: Black;
+    text-align: center;
+}
+
+.fa-solid {
+    color: #9e1033;
+    margin-left: 10px;
+    margin-top: 11px;
+}
+
+.para {
+    color: Black;
+}
+
+.pp2 {
+    color: Black;
+    font-size: 10px;
+    font-family: "Roboto";
+    font-weight: 400;
+}
+
+.noteK {
+    color: #3089f0;
+    font-weight: bold;
+    font-family: "Roboto";
+    font-size: 13px;
+    text-align: center;
+}
+
+.fa-backward {
+    margin-top: 75px;
+    margin-bottom: 20px;
+}
+
+.note_highlight2 {
+    color: #a62128;
+}
